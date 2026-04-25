@@ -1,4 +1,3 @@
-Implementação em Python
 estoque = []
 def cadastrar_produto():
  nome = input("Digite o nome do produto: ")
